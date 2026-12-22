@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+
 
 # 1. Python OOP: Abstract Class & Method Example
 
